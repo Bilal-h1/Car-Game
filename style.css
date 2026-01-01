@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #eee;
+    text-align: center;
+}
+
+.road-container {
+    position: relative;
+    width: 800px;
+    height: 400px;
+    margin: 20px auto;
+    border: 2px solid #333;
+    overflow: hidden;
+}
+
+.road {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.lane-divider {
+    position: absolute;
+    width: 100%;
+    height: 4px;
+    background: repeating-linear-gradient(to right,
+            #fff 0px,
+            #fff 20px,
+            transparent 20px,
+            transparent 40px);
+}
+
+.lane1 {
+    bottom: 90px;
+}
+
+.lane2 {
+    bottom: 170px;
+}
+
+.lane3 {
+    bottom: 250px;
+}
+
+.stop-line {
+    position: absolute;
+    left: 280px;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background: white;
+}
+
+.car {
+    position: absolute;
+    width: 100px;
+    left: 0;
+}
+
+.traffic-signal {
+    position: absolute;
+    top: 20px;
+    right: 30px;
+    background: #333;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.light {
+    width: 40px;
+    height: 40px;
+    margin: 6px auto;
+    border-radius: 50%;
+    background: #555;
+}
+
+.red.active {
+    background: red;
+}
+
+.yellow.active {
+    background: yellow;
+}
+
+.green.active {
+    background: green;
+}
+
+#challan {
+    color: red;
+    font-size: 22px;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+.hidden {
+    display: none;
+}
+
+.admin-login {
+    width: 400px;
+    margin: 20px auto;
+    background: #222;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.admin-login input {
+    width: 80%;
+    padding: 8px;
+}
+
+.admin-login button {
+    padding: 8px 15px;
+    margin-top: 10px;
+}
+
+.error {
+    color: crimson;
+}
+
+.admin-panel {
+    width: 800px;
+    margin: 20px auto;
+    background: #1f1f1f;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.admin-section {
+    margin-bottom: 15px;
+}
+
+.admin-panel button {
+    padding: 6px 12px;
+    margin-right: 6px;
+}
+
+.log {
+    background: #111;
+    padding: 10px;
+    border-radius: 6px;
+    max-height: 150px;
+    overflow-y: auto;
+}
+
+#violationLog {
+    list-style: none;
+    padding-left: 0;
+}
+
+#violationLog li {
+    font-size: 14px;
+    border-bottom: 1px solid #444;
+}

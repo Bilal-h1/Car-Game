@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Automatic Traffic Control System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Automatic Traffic Simulation</h1>
+
+<div class="road-container">
+    <img src="road.jpg" class="road">
+
+    <div class="lane-divider lane1"></div>
+    <div class="lane-divider lane2"></div>
+    <div class="lane-divider lane3"></div>
+
+    <div class="stop-line"></div>
+
+    <div id="cars-container"></div>
+
+    <div class="traffic-signal">
+        <div class="light red" id="red"></div>
+        <div class="light yellow" id="yellow"></div>
+        <div class="light green" id="green"></div>
+    </div>
+</div>
+
+<div id="challan" class="hidden"></div>
+
+<audio id="alertSound" src="alert.mp3"></audio>
+
+<div class="admin-login" id="adminLogin">
+    <h2>Admin Login</h2>
+    <input type="password" id="adminPassword" placeholder="Admin Password">
+    <button onclick="adminLogin()">Login</button>
+    <p id="loginError" class="error hidden">Invalid Password</p>
+</div>
+
+<div class="admin-panel hidden" id="adminPanel">
+    <h2>Traffic Control Room</h2>
+
+    <div class="admin-section">
+        <label>Signal Override:</label>
+        <button onclick="adminSetSignal('red')">RED</button>
+        <button onclick="adminSetSignal('green')">GREEN</button>
+        <button onclick="adminSetSignal('yellow')">YELLOW</button>
+    </div>
+
+    <div class="admin-section">
+        <label>Speed Limit:</label>
+        <input type="number" id="speedLimit" value="4" min="2" max="8">
+        <button onclick="updateSpeedLimit()">Apply</button>
+    </div>
+
+    <div class="admin-section">
+        <button onclick="pauseSystem()">Pause</button>
+        <button onclick="resumeSystem()">Resume</button>
+        <button onclick="adminLogout()">Logout</button>
+    </div>
+
+    <div class="admin-section log">
+        <h3>Violation Log</h3>
+        <ul id="violationLog"></ul>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
